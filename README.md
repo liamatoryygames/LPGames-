@@ -1,2 +1,2 @@
-# LPGames-
+# LPGames
 Game Developer
